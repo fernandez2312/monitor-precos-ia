@@ -1,0 +1,10 @@
+# Ambientes virtuais
+venv/
+.venv/
+
+# Caches do Python
+__pycache__/
+*.pyc
+
+# Banco de dados local (gerado dinamicamente pelos scripts)
+precos_produtos.db
